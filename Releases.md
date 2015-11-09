@@ -20,3 +20,10 @@ mvn nexus-staging:drop
 
 Please read Build Promotion with the Nexus Staging Suite in the book Repository Management with Nexus for more information about the Nexus Staging Maven Plugin.
 
+
+References:
+
+http://central.sonatype.org/pages/ossrh-guide.html
+http://central.sonatype.org/pages/requirements.html
+http://central.sonatype.org/pages/working-with-pgp-signatures.html
+http://central.sonatype.org/pages/choosing-your-coordinates.html
