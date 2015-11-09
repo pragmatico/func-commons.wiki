@@ -23,6 +23,7 @@ Please read Build Promotion with the Nexus Staging Suite in the book Repository 
 
 References:
 
+http://central.sonatype.org/pages/apache-maven.html
 http://central.sonatype.org/pages/ossrh-guide.html
 http://central.sonatype.org/pages/requirements.html
 http://central.sonatype.org/pages/working-with-pgp-signatures.html
