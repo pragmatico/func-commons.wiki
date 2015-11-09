@@ -1,4 +1,4 @@
-*Functions*
+# Functions
 
 - Exception transparency in Java 8:
 
