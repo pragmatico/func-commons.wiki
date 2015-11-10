@@ -15,3 +15,6 @@ https://github.com/GlenKPeterson/UncleJim/wiki/Comparison-with-Streams-and-Lambd
 Unchecked exception if...
 
 For desktop applications you must start the development of product by creating your own exception handling framework. Using you own framework usually you will wrap a checked exception into some of two to four wrappers (your custom sub-classes of RuntimeExcepion) and handle them by a single Exception Handler.
+
+http://programmers.stackexchange.com/questions/225931/workaround-for-java-checked-exceptions
+
